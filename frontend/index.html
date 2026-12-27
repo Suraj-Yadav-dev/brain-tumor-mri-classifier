@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroScan AI — Radiology Workstation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>NeuroScan AI</h1>
+    <span class="badge">2D CNN + Grad-CAM · 3D U-Net Lab</span>
+  </header>
+
+  <main class="grid">
+    <section class="panel">
+      <h2>2D MRI Classification</h2>
+      <input type="file" id="imgInput" accept="image/*" />
+      <button id="btnPredict2D" type="button">Run 2D Inference</button>
+      <div id="result2D" class="output"></div>
+      <img id="gradcamImg" alt="Grad-CAM overlay" class="preview" />
+    </section>
+
+    <section class="panel">
+      <h2>3D Segmentation Lab</h2>
+      <input type="file" id="niftiInput" accept=".nii,.nii.gz" />
+      <button id="btnPredict3D" type="button">Run 3D Segmentation</button>
+      <div id="result3D" class="output"></div>
+      <div id="meshViewer" class="viewer">Mesh stats will appear here</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
